@@ -1,0 +1,75 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE settings
+.vscode/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Raw and processed datasets
+data/orders.csv
+data/customers.csv
+data/stores.csv
+data/riders.csv
+data/experiment_assignment.csv
+data/cost_rider_by_hour.csv
+data/cost_sheet.json
+data/processed_output/*.csv
+
+# Local databases
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Generated outputs - protect customer and order-level data
+outputs/*.csv
+
+# Temporary and generated files
+outputs/*.xlsx
+outputs/*.db
+outputs/*.sqlite
+# Protect all local datasets and processed data
+data/raw/
+data/processed/
+data/processed_output/
+data/*.csv
+data/*.json
+
+# Protect local databases
+database/
+
+# Protect generated analytical outputs
+outputs/*.csv
+outputs/*.xlsx
+outputs/*.db
+outputs/*.sqlite
+
+# Exclude customer-level visualisations
+outputs/customer_clustering_pca.png
+outputs/refund_anomaly_visualisation.png
+
+# Keep original assessment materials out of the public repository
+data/README.md
+data/questions.md
+data/raw
+data/processed
