@@ -1,0 +1,5 @@
+city,refund_orders,total_refunded_gmv,average_refund,flagged_orders,anomaly_percentage
+Bengaluru,1918,645156.96,336.37,39,2.03
+Gurugram,1003,334294.26,333.29,46,4.59
+Hyderabad,976,317167.3,324.97,51,5.23
+Mumbai,1780,586162.51,329.3,35,1.97

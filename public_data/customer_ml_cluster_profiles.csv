@@ -1,0 +1,3 @@
+cluster,customers,avg_recency_days,avg_orders,avg_spend,median_spend,customer_percentage
+0,20728,7.12,6.7,3698.42,3269.92,55.16
+1,16852,22.82,2.06,1095.43,1021.44,44.84

@@ -1,0 +1,5 @@
+city,total_orders,total_net_gmv,average_net_gmv_per_order,night_orders,night_order_percentage,revenue_rank
+Bengaluru,58749,32123771.74,546.8,10070,17.14,1
+Mumbai,53326,29164027.49,546.9,8973,16.83,2
+Gurugram,31009,17017372.66,548.79,5239,16.9,3
+Hyderabad,30642,16815852.52,548.78,5061,16.52,4
